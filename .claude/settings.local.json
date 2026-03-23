@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(ls:*)",
+      "Bash(.venv/Scripts/python.exe create_shortcut.py)",
+      "Read(//d D:/zhuomian/**)",
+      "Bash(cmd /c build.bat)",
+      "Bash(cmd.exe /c \"build.bat\")"
+    ]
+  }
+}
